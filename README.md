@@ -21,3 +21,4 @@ App opens on http://localhost:5173
 - Data persists in `localStorage` so you can refresh and keep uploads/exhibitions.
 - Real authentication and backend are out of scope; this is a front-end working prototype.
 - You can change sample images and texts in `src/lib/storage.js`.
+"# art-gallery" 
